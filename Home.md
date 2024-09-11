@@ -101,7 +101,7 @@ Normal Started   Started container pre-install-upgrade-job                      
 
 In Azure DevOps, if everything is successful, the event and log output will be collapsed.
 
-![PreHook text](/images/pre-hook.png)
+![PreHook text](images/pre-hook.png)
 
 ### Main Pod Output
 
@@ -193,7 +193,7 @@ Warning Failed            Error: ErrImageNeverPull                              
 
 By default success messages are green and errors will be in red. For example:
 
-![Error test](/images/error-text.png)
+![Error test](images/error-text.png)
 
 ### Pod Crash
 
